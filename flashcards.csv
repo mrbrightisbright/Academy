@@ -1,0 +1,51 @@
+Front,Back,Module,Lesson
+Digital footprint,The trail of data created by online activity,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Asset,Something valuable that should be protected,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Threat,Something that can cause harm,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Vulnerability,A weakness that can be exploited,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Risk,Likelihood and impact of harm,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Control,A safeguard that reduces risk,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+P.A.U.S.E.,"Pause, Ask, Understand, Save, Escalate",Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Public data,Information intended for broad viewing,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Private data,Information meant for limited access,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Sensitive data,Information that can cause harm if exposed,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+MFA,Multifactor authentication; more than one proof of identity,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Phishing,"A deceptive message to steal money, data, or access",Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Smishing,SMS or text-message phishing,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Vishing,Voice phishing,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+BEC,Business email compromise,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Impersonation,Pretending to be a trusted person or organization,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Out-of-band verification,Checking through a separate trusted channel,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Ransomware,Malware that locks or encrypts data and demands payment,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Backup,A recoverable copy of data,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Tested restore,Proof that a backup can actually recover data,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Cryptojacking,Unauthorized use of computing power for crypto mining,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Money mule,A person used to move stolen money,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Surface web,Public web pages indexed by search engines,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Deep web,Private or non-indexed online content such as email or banking,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Dark web,Hidden services requiring special access software,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Data breach,Unauthorized exposure of data,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Authorization,Permission to perform an action,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Scope,The approved boundary for security work,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Responsible disclosure,Safe private reporting of a vulnerability to the owner,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Evidence,Information that supports an observation,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Credential theft,"Stealing usernames, passwords, tokens, or keys",Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Incident note,A short structured record of a security event,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Report early,A habit that reduces incident impact,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Do not click,Safe default for suspicious links,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Do not upload private files,Privacy rule for public scanning tools,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Ethics question 1,Do I have permission?,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Ethics question 2,Is this inside scope?,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Ethics question 3,Could this harm people or systems?,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Ethics question 4,How should I report it safely?,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Warning sign: urgency,Pressure to act quickly,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Warning sign: secrecy,Instruction not to tell normal contacts,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Warning sign: payment,"Request for gift cards, crypto, or transfer",Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Warning sign: login link,Request to enter credentials from a message,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Recovery code,A sensitive code that can regain account access,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Account takeover,Unauthorized control of an account,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Endpoint,A user device such as a laptop or phone,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Endpoint protection,Tools that detect or block malicious activity on devices,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Incident response,Coordinated actions to handle a cybersecurity incident,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Fraud reporting,Notifying official or internal channels about scams,Module 1 - Digital Safety and Cyber Ethics,Module-wide
+Security awareness,Training people to notice and report risk,Module 1 - Digital Safety and Cyber Ethics,Module-wide

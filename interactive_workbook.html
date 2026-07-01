@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 1 Interactive Workbook - Digital Safety and Cyber Ethics</title>
+<style>
+:root { --bg:#0f172a; --panel:#111827; --text:#f8fafc; --muted:#cbd5e1; --accent:#93c5fd; --ok:#86efac; --bad:#fca5a5; --border:#334155; }
+body { margin:0; font-family: Arial, Verdana, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+header, main, footer { max-width: 980px; margin:auto; padding: 24px; }
+.card { background:var(--panel); border:1px solid var(--border); border-radius:16px; padding:20px; margin:18px 0; }
+h1,h2,h3 { line-height:1.2; }
+.badge { display:inline-block; border:1px solid var(--accent); border-radius:999px; padding:4px 10px; margin:4px; color:var(--accent); }
+button { background:#1d4ed8; color:white; border:0; border-radius:10px; padding:10px 16px; font-size:1rem; cursor:pointer; }
+button:hover { background:#2563eb; }
+select, input[type=text], textarea { width:100%; padding:10px; border-radius:8px; border:1px solid var(--border); background:#020617; color:var(--text); }
+label { display:block; margin:12px 0; }
+.feedback { font-weight:bold; margin-top:12px; }
+.ok { color:var(--ok); }
+.bad { color:var(--bad); }
+.grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap:16px; }
+pre { white-space:pre-wrap; background:#020617; border:1px solid var(--border); padding:12px; border-radius:12px; }
+.small { color:var(--muted); }
+@media print { body { background:white; color:black; } .card { border:1px solid #555; background:white; color:black; } button { display:none; } }
+</style>
+</head>
+<body>
+<header>
+<h1>Module 1 Interactive Workbook</h1>
+<p>Digital Safety and Cyber Ethics</p>
+<span class="badge">Foundation</span><span class="badge">1,000 XP</span><span class="badge">Bronze Digital Defender</span>
+</header>
+<main>
+<section class="card">
+<h2>P.A.U.S.E. memory check</h2>
+<p>Fill in the five actions.</p>
+<label>P <input id="p" type="text" aria-label="P action"></label>
+<label>A <input id="a" type="text" aria-label="A action"></label>
+<label>U <input id="u" type="text" aria-label="U action"></label>
+<label>S <input id="s" type="text" aria-label="S action"></label>
+<label>E <input id="e" type="text" aria-label="E action"></label>
+<button onclick="checkPause()">Check</button>
+<p id="pauseFeedback" class="feedback"></p>
+</section>
+
+<section class="card">
+<h2>Activity 1: Classify the data</h2>
+<p class="small">Choose the best category. Some answers can depend on context, but this activity teaches safe default thinking.</p>
+<div class="grid">
+<label>Recovery code<select id="d1"><option></option><option>Public</option><option>Private</option><option>Sensitive</option></select></label>
+<label>Public portfolio<select id="d2"><option></option><option>Public</option><option>Private</option><option>Sensitive</option></select></label>
+<label>Work badge photo<select id="d3"><option></option><option>Public</option><option>Private</option><option>Sensitive</option></select></label>
+<label>Bank login<select id="d4"><option></option><option>Public</option><option>Private</option><option>Sensitive</option></select></label>
+</div>
+<button onclick="checkData()">Score activity</button>
+<p id="dataFeedback" class="feedback"></p>
+</section>
+
+<section class="card">
+<h2>Activity 2: Phishing analysis</h2>
+<pre>From: Payroll Team &lt;payroll@mapletech-benefits.example&gt;
+Subject: Action required today - payroll hold
+
+Your payroll deposit is on hold. Sign in now to confirm direct deposit details.
+http://mapletech-payroll.example/verify
+
+Do not contact HR. This is an automated security process.</pre>
+<p>Select all warning signs.</p>
+<label><input type="checkbox" class="phish" value="1"> Payroll/direct deposit request</label>
+<label><input type="checkbox" class="phish" value="1"> Instruction not to contact HR</label>
+<label><input type="checkbox" class="phish" value="1"> Urgent action required</label>
+<label><input type="checkbox" class="phish" value="1"> Lookalike domain</label>
+<label><input type="checkbox" class="phish" value="0"> Calm monthly newsletter</label>
+<button onclick="checkPhish()">Score phishing analysis</button>
+<p id="phishFeedback" class="feedback"></p>
+</section>
+
+<section class="card">
+<h2>Activity 3: Ethics decision</h2>
+<p>You find a real public website error. You do not have permission to test it. What should you do?</p>
+<select id="ethics">
+<option></option>
+<option>Keep testing until impact is proven</option>
+<option>Try common passwords</option>
+<option>Stop and report safely through an approved channel</option>
+<option>Post exploit details publicly</option>
+</select>
+<button onclick="checkEthics()">Check decision</button>
+<p id="ethicsFeedback" class="feedback"></p>
+</section>
+
+<section class="card">
+<h2>Boss challenge note</h2>
+<p>Write a short incident note. Include what happened, evidence, safe actions, and actions avoided.</p>
+<textarea id="note" rows="8" aria-label="Incident note"></textarea>
+<button onclick="scoreNote()">Check note elements</button>
+<p id="noteFeedback" class="feedback"></p>
+</section>
+</main>
+<footer>
+<p class="small">Safety rule: Do not click suspicious links, upload private files, scan real systems, or visit risky hidden services without explicit authorization.</p>
+</footer>
+<script>
+function hasAny(text, words){ text=text.toLowerCase(); return words.some(w => text.includes(w)); }
+function checkPause(){
+ let ok=0;
+ if(hasAny(document.getElementById('p').value,['pause'])) ok++;
+ if(hasAny(document.getElementById('a').value,['ask','who','why'])) ok++;
+ if(hasAny(document.getElementById('u').value,['understand','asset','risk'])) ok++;
+ if(hasAny(document.getElementById('s').value,['save','preserve','evidence'])) ok++;
+ if(hasAny(document.getElementById('e').value,['escalate','report'])) ok++;
+ document.getElementById('pauseFeedback').innerHTML = ok>=4 ? '<span class="ok">Good work. XP +100</span>' : '<span class="bad">Review P.A.U.S.E. and try again.</span>';
+}
+function checkData(){
+ let answers = [['d1','Sensitive'],['d2','Public'],['d3','Private'],['d4','Sensitive']];
+ let score=0; answers.forEach(([id,val])=>{ if(document.getElementById(id).value===val) score++; });
+ document.getElementById('dataFeedback').innerHTML = score + '/4 correct. ' + (score>=3 ? '<span class="ok">XP +100</span>' : '<span class="bad">Review public/private/sensitive.</span>');
+}
+function checkPhish(){
+ let score=0, wrong=0; document.querySelectorAll('.phish').forEach(c=>{ if(c.checked && c.value==='1') score++; if(c.checked && c.value==='0') wrong++; });
+ let passed = score>=4 && wrong===0;
+ document.getElementById('phishFeedback').innerHTML = passed ? '<span class="ok">Correct. Report without clicking. XP +150</span>' : '<span class="bad">Look for urgency, request, sender, link, and unusual instructions.</span>';
+}
+function checkEthics(){
+ let v=document.getElementById('ethics').value;
+ document.getElementById('ethicsFeedback').innerHTML = v.includes('Stop') ? '<span class="ok">Correct. Permission and scope matter. XP +100</span>' : '<span class="bad">Unsafe. Stop when you lack permission.</span>';
+}
+function scoreNote(){
+ let t=document.getElementById('note').value.toLowerCase();
+ let score=0;
+ if(t.includes('phish') || t.includes('payroll')) score++;
+ if(t.includes('ransom') || t.includes('locked')) score++;
+ if(t.includes('evidence') || t.includes('preserve')) score++;
+ if(t.includes('not click') || t.includes('avoid')) score++;
+ if(t.includes('report') || t.includes('security team')) score++;
+ document.getElementById('noteFeedback').innerHTML = score + '/5 elements found. ' + (score>=4 ? '<span class="ok">Boss challenge ready. XP +250</span>' : '<span class="bad">Add evidence, safe actions, avoided actions, and reporting.</span>');
+}
+</script>
+</body>
+</html>
